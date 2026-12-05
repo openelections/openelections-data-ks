@@ -2,3 +2,12 @@
 
 # openelections-data-ks
 Pre-processed results for Kansas elections
+
+## Data available
+- [2012](2012/) - general, precinct-level
+- [2014](2014/) - general, precinct-level
+- [2016](2016/) - primary and general, precinct-level
+- [2017](2017/) - special general elections, precinct-level
+- [2018](2018/) - primary and general, precinct-level
+- [2020](2020/) - general, precinct-level
+- [2026](2026/) - primary (August 4), statewide precinct-level results built from Secretary of State precinct-level exports by [src/2026/build-statewide-precinct.py](src/2026/build-statewide-precinct.py)
