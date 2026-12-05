@@ -81,7 +81,7 @@ def as_int(v):
 
 
 def norm_precinct(p):
-    s = str(p).strip()
+    s = " ".join(str(p).split())
     if s.isdigit() and str(int(s)) != s:
         return str(int(s))
     return s
